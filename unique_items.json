@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 09:32:26",
+  "updated_at": "2026-12-10 20:17:57",
   "items": [
     {
       "name": "モルタクラクス\n（The Mortacrux）",
@@ -259,9 +259,9 @@
       "class": "バーバリアン\nドルイド\nネクロマンサー\nローグ\nソーサラー\nパラディン\nウォーロック",
       "drops": {
         "bosses": [
-          "ベリアル"
+          "ウリヴァー"
         ],
-        "general": true
+        "general": false
       },
       "note": "★S13で追加"
     },
@@ -275,7 +275,7 @@
         "bosses": [
           "バルタック"
         ],
-        "general": true
+        "general": false
       },
       "note": ""
     },
@@ -289,7 +289,7 @@
         "bosses": [
           "ヴァーシャン"
         ],
-        "general": true
+        "general": false
       },
       "note": ""
     },
@@ -315,9 +315,9 @@
       "class": "バーバリアン\nドルイド\nネクロマンサー\nローグ\nソーサラー\nパラディン\nウォーロック",
       "drops": {
         "bosses": [
-          "ベリアル"
+          "氷に包まれた獣"
         ],
-        "general": true
+        "general": false
       },
       "note": ""
     },
@@ -371,9 +371,9 @@
       "class": "バーバリアン\nネクロマンサー\nパラディン\nウォーロック",
       "drops": {
         "bosses": [
-          "ベリアル"
+          "帝王ジア"
         ],
-        "general": true
+        "general": false
       },
       "note": ""
     },
@@ -401,7 +401,7 @@
         "bosses": [
           "ブッチャー"
         ],
-        "general": true
+        "general": false
       },
       "note": ""
     },
@@ -635,9 +635,9 @@
       "class": "バーバリアン\nドルイド\nスピリットボーン",
       "drops": {
         "bosses": [
-          "ベリアル"
+          "バルタック"
         ],
-        "general": true
+        "general": false
       },
       "note": ""
     },
@@ -705,7 +705,7 @@
       "class": "スピリットボーンのみ",
       "drops": {
         "bosses": [
-          "デュリエル"
+          "アスタロス"
         ],
         "general": false
       },
@@ -733,7 +733,7 @@
       "class": "スピリットボーンのみ",
       "drops": {
         "bosses": [
-          "ヴァーシャン"
+          "グリゴワール"
         ],
         "general": false
       },
@@ -845,7 +845,7 @@
       "class": "ソーサラーのみ",
       "drops": {
         "bosses": [
-          "氷に包まれた獣"
+          "グリゴワール"
         ],
         "general": false
       },
@@ -915,7 +915,7 @@
       "class": "ソーサラーのみ",
       "drops": {
         "bosses": [
-          "ヴァーシャン"
+          "氷に包まれた獣"
         ],
         "general": false
       },
@@ -1433,8 +1433,7 @@
       "class": "ウォーロックのみ",
       "drops": {
         "bosses": [
-          "ウリヴァー",
-          "アスタロス"
+          "ウリヴァー"
         ],
         "general": false
       },
@@ -1492,7 +1491,7 @@
         "bosses": [
           "アスタロス"
         ],
-        "general": true
+        "general": false
       },
       "note": ""
     },
@@ -1506,7 +1505,7 @@
         "bosses": [
           "アンダリエル"
         ],
-        "general": true
+        "general": false
       },
       "note": ""
     },
@@ -1532,9 +1531,10 @@
       "class": "バーバリアン\nドルイド\nネクロマンサー\nローグ\nソーサラー\nスピリットボーン\nパラディン\nウォーロック",
       "drops": {
         "bosses": [
-          "ベリアル"
+          "ブッチャー",
+          "トリストラムクエスト「宿屋の看板」"
         ],
-        "general": true
+        "general": false
       },
       "note": ""
     },
@@ -1546,9 +1546,9 @@
       "class": "バーバリアン\nドルイド\nネクロマンサー\nローグ\nソーサラー\nスピリットボーン\nパラディン\nウォーロック",
       "drops": {
         "bosses": [
-          "ベリアル"
+          "アンダリエル"
         ],
-        "general": true
+        "general": false
       },
       "note": ""
     },
@@ -1560,9 +1560,9 @@
       "class": "バーバリアン\nドルイド\nネクロマンサー\nローグ\nソーサラー\nスピリットボーン\nパラディン\nウォーロック",
       "drops": {
         "bosses": [
-          "ベリアル"
+          "憎悪の先駆者"
         ],
-        "general": true
+        "general": false
       },
       "note": ""
     },
@@ -1602,7 +1602,7 @@
       "class": "バーバリアンのみ",
       "drops": {
         "bosses": [
-          "ブッチャー"
+          "デュリエル"
         ],
         "general": false
       },
@@ -1826,7 +1826,7 @@
         "bosses": [
           "デュリエル"
         ],
-        "general": true
+        "general": false
       },
       "note": ""
     },
@@ -1852,9 +1852,9 @@
       "class": "バーバリアン\nドルイド\nネクロマンサー\nローグ\nソーサラー\nスピリットボーン\nパラディン\nウォーロック",
       "drops": {
         "bosses": [
-          "ベリアル"
+          "グリゴワール"
         ],
-        "general": true
+        "general": false
       },
       "note": ""
     },
@@ -1866,9 +1866,9 @@
       "class": "バーバリアン\nドルイド\nネクロマンサー\nローグ\nソーサラー\nスピリットボーン\nパラディン\nウォーロック",
       "drops": {
         "bosses": [
-          "ベリアル"
+          "ヴァーシャン"
         ],
-        "general": true
+        "general": false
       },
       "note": ""
     },
@@ -2244,8 +2244,7 @@
       "class": "ウォーロックのみ",
       "drops": {
         "bosses": [
-          "グリゴワール",
-          "帝王ジア"
+          "グリゴワール"
         ],
         "general": false
       },
@@ -2287,7 +2286,7 @@
         "bosses": [
           "グリゴワール"
         ],
-        "general": true
+        "general": false
       },
       "note": ""
     },
@@ -2349,7 +2348,6 @@
       "class": "バーバリアンのみ",
       "drops": {
         "bosses": [
-          "アスタロス",
           "バルタック"
         ],
         "general": false
@@ -2628,7 +2626,7 @@
         "bosses": [
           "憎悪の先駆者"
         ],
-        "general": true
+        "general": false
       },
       "note": ""
     },
@@ -2640,7 +2638,7 @@
       "class": "バーバリアンのみ",
       "drops": {
         "bosses": [
-          "デュリエル"
+          "ヴァーシャン"
         ],
         "general": false
       },
@@ -2894,7 +2892,7 @@
         "bosses": [
           "ウリヴァー"
         ],
-        "general": true
+        "general": false
       },
       "note": ""
     },
@@ -3317,9 +3315,7 @@
       "affix": "固有1：基本能力値\n固有2：攻撃速度",
       "class": "バーバリアン\nドルイド\nネクロマンサー\nローグ\nソーサラー\nスピリットボーン\nパラディン\nウォーロック",
       "drops": {
-        "bosses": [
-          "ブッチャー"
-        ],
+        "bosses": [],
         "general": true
       },
       "note": ""
@@ -3344,9 +3340,9 @@
       "class": "バーバリアン\nドルイド\nネクロマンサー\nローグ\nソーサラー\nスピリットボーン\nパラディン\nウォーロック",
       "drops": {
         "bosses": [
-          "ベリアル"
+          "デュリエル"
         ],
-        "general": true
+        "general": false
       },
       "note": ""
     },
@@ -3750,7 +3746,7 @@
       "class": "スピリットボーンのみ",
       "drops": {
         "bosses": [
-          "アンダリエル"
+          "帝王ジア"
         ],
         "general": false
       },
@@ -3960,7 +3956,7 @@
         "bosses": [
           "氷に包まれた獣"
         ],
-        "general": true
+        "general": false
       },
       "note": "★S13で追加"
     },
@@ -3986,7 +3982,7 @@
         "bosses": [
           "帝王ジア"
         ],
-        "general": true
+        "general": false
       },
       "note": ""
     },
@@ -4024,9 +4020,9 @@
       "class": "バーバリアン\nドルイド\nネクロマンサー\nローグ\nソーサラー\nスピリットボーン\nパラディン\nウォーロック",
       "drops": {
         "bosses": [
-          "ベリアル"
+          "アスタロス"
         ],
-        "general": true
+        "general": false
       },
       "note": ""
     },
